@@ -27,19 +27,6 @@ A collection of independent Lua mods for Shorelands Playtest, maintained by Arnt
 
 For manual source installation, copy the desired individual folders under `mods/` to the game's `mods/` directory. Do not copy the repository root or `optional/` directory into the game. Do not rename mod folders: IDs are used for saved settings and history. Back up the existing folders and `mods_data/` first. Do not delete saved data or BepInEx configuration. Avoid running two versions of the same mod or duplicate chat helper mods.
 
-## Stardew Shorelands Soundpack
-
-The soundpack is available as a separate optional release download for players who want to customize Shorelands' audio. It can be installed alongside the QoL mods or used on its own with ShorelandsMods.
-
-* Seasonal day and night ambience, rain and snowfall.
-* Surface-specific footsteps with multiple variations.
-* Fishing, planting, harvesting, item pickups, offerings and UI sound effects.
-* Individual sound toggles, volume controls and sound previews in Options > Mods.
-
-Extract the `stardew\_shorelands\_soundpack` folder into the game's `mods/` directory. When updating from an older soundpack, back up and replace that mod folder to remove obsolete assets. Keep the folder name and saved settings unchanged. Disable other soundpacks if they cause duplicate sounds.
-
-For developers, the optional source folder is under `optional/`. The source-only version requires the corresponding authorized audio and cue files (see `ASSETS\_REQUIRED.txt`); use the packaged soundpack release for normal installation.
-
 ## Development and release packaging
 
 These are interpreted Lua mods. No compiler, mod loader source or DLL is needed here. Edit `init.lua`, `settings.lua`, `mod.xml` or the mod's own assets. Test against the installed host.
