@@ -22,7 +22,7 @@ A collection of independent Lua mods for Shorelands Playtest, maintained by Arnt
 
 1. Install ShorelandsMods separately and close the game.
 2. From this repository's [Releases](../../releases), download the **Shorelands QoL Modpack ZIP**. Do not download the automatically generated source archive for installation.
-3. Extract the mod folders from the downloaded ZIPs into `Steam/steamapps/common/Shorelands Playtest/mods/`. The folder `mods/sky\_orb` should contain `init.lua`, `mod.xml`, `settings.lua` and `files/`.
+3. Extract the mod folders from the downloaded ZIPs into `Steam/steamapps/common/Shorelands Playtest/mods/`. The folder `mods/sky_orb` should contain `init.lua`, `mod.xml`, `settings.lua` and `files/`.
 4. Launch the game and enable the desired mods under Options > Mods. You do not need to enable all mods.
 
 For manual source installation, copy the desired individual folders under `mods/` to the game's `mods/` directory. Do not copy the repository root or `optional/` directory into the game. Do not rename mod folders: IDs are used for saved settings and history. Back up the existing folders and `mods\_data/` first. Do not delete saved data or BepInEx configuration. Avoid running two versions of the same mod or duplicate chat helper mods.
