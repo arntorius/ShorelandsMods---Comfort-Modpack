@@ -1,0 +1,4 @@
+<Sounds>
+  <Sound name="ui_open" volume="0.5" />
+  <Sound name="ui_close" volume="0.5" />
+</Sounds>

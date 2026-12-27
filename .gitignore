@@ -1,0 +1,20 @@
+# Game-local files and user data
+BepInEx/
+mods_data/
+config/
+*.cfg
+*.log
+_names.txt
+_api.txt
+*.dll
+*.exe
+*.pdb
+__pycache__/
+.DS_Store
+Thumbs.db
+dist/
+# Optional soundpack assets must not be published without clearance.
+/optional/stardew_shorelands_soundpack/**/*.wav
+/optional/stardew_shorelands_soundpack/**/*.ogg
+/optional/stardew_shorelands_soundpack/**/*.mp3
+/optional/stardew_shorelands_soundpack/**/*.png
