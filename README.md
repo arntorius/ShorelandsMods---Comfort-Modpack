@@ -5,7 +5,7 @@ A collection of independent Lua mods for Shorelands Playtest, maintained by Arnt
 ## Requirements
 
 * Shorelands Playtest (Steam)
-* [ShorelandsMods by zerfl](https://github.com/zerfl/ShorelandsMods), host version 0.5.0 or later (the collection was developed against 0.5.0; newer versions are not automatically verified). Install the host separately using its [releases](https://github.com/zerfl/ShorelandsMods/releases) and instructions.
+* [ShorelandsMods by zerfl](https://github.com/zerfl/ShorelandsMods), host version 0.5.0 or later (the collection was developed against 0.5.0; newer versions are not automatically verified). Install the host separately using its [releases](https://github.com/zerfl/ShorelandsMods/releases) and instructions. Note, you do not need the example mods.
 
 ## Mods
 
