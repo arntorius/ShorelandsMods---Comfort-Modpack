@@ -31,7 +31,7 @@ For manual source installation, copy the desired individual folders under `mods/
 
 These are interpreted Lua mods. No compiler, mod loader source or DLL is needed here. Edit `init.lua`, `settings.lua`, `mod.xml` or the mod's own assets. Test against the installed host.
 
-Run `python tools/build\_release.py` to generate `dist/Shorelands-QoL-v0.1.0.zip`. This ZIP contains the six QoL mod folders directly, without personal data or the host. Package the complete `stardew\_shorelands\_soundpack` folder separately as its own release ZIP, including the authorized audio and cue assets. Individual mods retain their own versions.
+Run `python tools/build_release.py` to generate `dist/Shorelands-QoL-v0.1.0.zip`. This ZIP contains the six QoL mod folders directly, without personal data or the host. 
 
 ## Credits and dependency
 
